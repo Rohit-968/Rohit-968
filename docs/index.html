@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rohit Vinod, business analyst</title>
+<meta name="claude:search" content="Personal portfolio website of a business and data analyst: selected results in a ruled ledger, three case studies written as business stories, experience, projects, research, credentials and contact. Stone background, black type and a brick-red accent, with light and dark themes. Also called a resume site or analyst portfolio.">
+<meta name="description" content="Rohit Vinod: business analyst and final-year Data Science student at MIT Manipal. Case studies in sales analytics, flight-delay prediction and credit-risk policy. Available for a 4 to 6 month internship from January 2027.">
+<meta property="og:title" content="Rohit Vinod, business analyst">
+<meta property="og:description" content="Case studies in sales analytics, aviation and credit risk. Available for a 4 to 6 month internship from January 2027, India or remote.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a consultant's engagement summary, calm, exact, evidence first
+   IDEA the ruled results ledger at the front of a client report; every claim has a figure and a source
+   PICTURE the impact ledger: four engagements, what changed, the result in large figures; case pages carry real charts
+   COLOUR stone ground, black ink, white panels, one brick accent for results and actions
+   TYPE Schibsted Grotesk 700 for display, Schibsted Grotesk 400/500 for text
+   LAYOUT laptop: name and pitch across the top with photo and availability at right, ledger full width beneath; phone: stacked, ledger rows become cards */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#121110,#ece8e2);--soft:light-dark(#57524c,#a9a29a);--panel:light-dark(#fff,#211e1b);--rule:light-dark(#cfcac2,#37322d);--brick:light-dark(#c8371e,#ec6a4f);--brick-ink:light-dark(#fff,#171513);--tint:light-dark(#f4f2ee,#1c1917)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--brick)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--brick);outline-offset:3px;border-radius:2px}
+img{max-width:100%;display:block}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:20px;letter-spacing:-.01em;line-height:1.25}
+p{margin:0 0 14px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band+.band{border-top:1px solid var(--rule)}
+.soft{color:var(--soft)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;border:1.5px solid var(--ink);background:none;color:var(--ink);font:600 15px/1 inherit;font-family:inherit;text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.main{background:var(--brick);border-color:var(--brick);color:var(--brick-ink)}
+.btn.main:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+/* nav */
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+.brand{font-weight:700;font-size:18px;text-decoration:none;letter-spacing:-.01em;margin-right:auto;white-space:nowrap}
+.links{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:15px}
+.links a{text-decoration:none;padding:6px 0}
+.links a:hover{color:var(--brick)}
+.top .btn{min-height:40px;padding:8px 14px;font-size:14px}
+@media(max-width:820px){.links{display:none}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:clamp(24px,4vw,64px);align-items:end}
+.name{font-size:clamp(46px,7.4vw,92px);line-height:.98;letter-spacing:-.035em}
+.pitch{font-size:clamp(22px,2.4vw,30px);line-height:1.25;letter-spacing:-.015em;font-weight:500;margin:18px 0 18px;max-width:28ch}
+.pitch em{font-style:normal;color:var(--brick)}
+.intro{max-width:62ch;color:var(--soft)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.card{background:var(--panel);border:1px solid var(--rule);padding:20px}
+.me{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:start}
+.me img{width:96px;height:96px;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.05)}
+.me .facts{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:14px}
+.avail{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.45}
+.dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--brick);margin-top:6px;box-shadow:0 0 0 0 var(--brick);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--brick) 60%,transparent)}70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
+@media(prefers-reduced-motion:reduce){.dot{animation:none}*{transition:none!important}}
+.facts{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:14px}
+.facts dt{color:var(--soft)}
+.facts dd{margin:0}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+/* ledger */
+.ledger{margin-top:clamp(32px,5vw,56px);background:var(--panel);border:1px solid var(--rule)}
+.lhead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;padding:16px 22px;border-bottom:2px solid var(--ink)}
+.lhead h2{font-size:20px;letter-spacing:-.01em}
+.lhead span{font-size:14px;color:var(--soft)}
+.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr) minmax(0,1.2fr) 28px;gap:20px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--rule);text-decoration:none;transition:background .15s}
+.row:last-child{border-bottom:0}
+a.row:hover{background:var(--tint)}
+a.row:hover .arrow{color:var(--brick);transform:translateX(3px)}
+.who strong{display:block;font-size:17px}
+.who span,.what{font-size:15px;color:var(--soft)}
+.fig-big{font-size:clamp(28px,3.4vw,44px);font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--brick);white-space:nowrap}
+.fig-big small{font-size:15px;font-weight:500;color:var(--soft);letter-spacing:0;margin-left:6px;white-space:normal}
+.arrow{font-size:20px;transition:transform .15s;text-align:right}
+@media(max-width:720px){.row{grid-template-columns:minmax(0,1fr) 24px;gap:6px 12px}.row .fig-big{grid-column:1;grid-row:3}.row .what{grid-column:1}.row .arrow{grid-column:2;grid-row:1}}
+/* sections */
+.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;align-items:end;margin-bottom:32px}
+.shead p{margin:0;color:var(--soft);max-width:60ch}
+@media(max-width:720px){.shead{grid-template-columns:minmax(0,1fr)}}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.case{display:flex;flex-direction:column;gap:12px;background:var(--panel);border:1px solid var(--rule);padding:24px;text-decoration:none;transition:border-color .15s,transform .15s}
+.case:hover{border-color:var(--ink);transform:translateY(-2px)}
+.case .k{font-size:14px;color:var(--soft)}
+.case p{color:var(--soft);font-size:15.5px;margin:0}
+.case .res{margin-top:auto;padding-top:14px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.case .res b{font-size:28px;letter-spacing:-.02em;color:var(--brick);white-space:nowrap}
+.case .res span{font-size:14px;color:var(--soft);text-align:right}
+@media(max-width:960px){.cases{grid-template-columns:minmax(0,1fr)}}
+.xp{border-top:2px solid var(--ink)}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.job .when{font-size:15px;color:var(--soft)}
+.job .when b{display:block;color:var(--ink);font-weight:600}
+.job ul{margin:10px 0 0;padding-left:18px}
+.job li{margin-bottom:6px}
+.job li::marker{color:var(--brick)}
+@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr);gap:6px}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.proj{background:var(--panel);padding:22px;display:flex;flex-direction:column;gap:8px}
+.proj p{font-size:15px;color:var(--soft);margin:0}
+.proj .tools{font-size:13.5px;color:var(--soft);margin-top:auto;padding-top:8px}
+.proj a.more{font-size:14px;font-weight:600}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.skills ul{list-style:none;margin:12px 0 0;padding:0}
+.skills li{padding:8px 0;border-bottom:1px solid var(--rule);font-size:15.5px}
+@media(max-width:860px){.skills{grid-template-columns:minmax(0,1fr)}}
+.paper{border-left:3px solid var(--brick);padding-left:22px}
+.paper h3{font-size:clamp(20px,2vw,24px);margin-bottom:10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:14px;margin:20px 0}
+.stats div{border-top:2px solid var(--ink);padding-top:8px}
+.stats b{display:block;font-size:28px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stats span{font-size:14px;color:var(--soft)}
+.creds{list-style:none;margin:12px 0 0;padding:0}
+.creds li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15.5px}
+.creds li span{color:var(--soft);font-size:14px;text-align:right;flex:0 1 auto;max-width:45%}
+.creds a{font-weight:500}
+.contact{background:var(--brick);color:var(--brick-ink)}
+.contact h2{font-size:clamp(32px,4.6vw,56px);max-width:18ch}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
+.contact p{max-width:52ch}
+.clist{display:grid;gap:10px}
+.clist a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid color-mix(in srgb,var(--brick-ink) 40%,transparent);text-decoration:none;font-size:18px;font-weight:500}
+.clist a span{opacity:.8;font-size:15px;overflow-wrap:anywhere;text-align:right}
+.clist a:hover{padding-left:6px}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+/* case pages */
+.cs[hidden],.home[hidden]{display:none}
+.back{display:inline-block;font-size:15px;font-weight:600;text-decoration:none;margin-bottom:28px}
+.back:hover{color:var(--brick)}
+.cs h1{font-size:clamp(34px,4.8vw,56px);max-width:22ch}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:16px;margin:28px 0 0;padding:18px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.meta div span{display:block;font-size:14px;color:var(--soft)}
+.meta div b{font-weight:600;font-size:15.5px}
+.story{display:grid;grid-template-columns:190px minmax(0,1fr);gap:16px 32px;margin-top:40px}
+.story h2{font-size:22px;letter-spacing:-.01em;padding-top:3px}
+.story>div{max-width:70ch}
+.story ol,.story ul{padding-left:20px;margin:0 0 14px}
+.story li{margin-bottom:8px}
+.story li::marker{color:var(--brick);font-weight:700}
+@media(max-width:720px){.story{grid-template-columns:minmax(0,1fr);gap:8px}.story h2{margin-top:16px}}
+.chart{background:var(--panel);border:1px solid var(--rule);padding:clamp(18px,3vw,28px);margin:40px 0}
+.chart h3{margin-bottom:4px}
+.chart .note{font-size:14px;color:var(--soft);margin:12px 0 0}
+.db{display:grid;grid-template-columns:150px minmax(0,1fr) 128px;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.db:last-of-type{border-bottom:0}
+.track{position:relative;height:28px}
+.track::before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:var(--rule)}
+.seg{position:absolute;top:12px;height:4px;background:var(--brick);opacity:.45}
+.pt{position:absolute;top:6px;width:16px;height:16px;margin-left:-8px;border-radius:50%;border:2px solid var(--ink);background:var(--panel)}
+.pt.b{background:var(--brick);border-color:var(--brick)}
+.db .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--soft);margin:12px 0 6px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);vertical-align:-1px;margin-right:6px}
+.key i.b{background:var(--brick);border-color:var(--brick)}
+.bars .br{display:grid;grid-template-columns:190px minmax(0,1fr) 84px;gap:12px;align-items:center;padding:7px 0;font-size:15px}
+.bars .bar{height:18px;background:var(--rule)}
+.bars .bar i{display:block;height:100%;background:var(--ink)}
+.bars .br.hi .bar i{background:var(--brick)}
+.bars .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:560px){.db{grid-template-columns:minmax(0,1fr) auto}.db .track{grid-column:1/-1;grid-row:2}.bars .br{grid-template-columns:minmax(0,1fr) 70px}.bars .bar{grid-column:1/-1;grid-row:2}}
+.tbl{overflow-x:auto;margin-top:16px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:11px 10px;border-bottom:1px solid var(--rule);text-align:left}
+th{font-weight:600;font-size:14px;color:var(--soft);border-bottom:2px solid var(--ink)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.hi td{background:color-mix(in srgb,var(--brick) 10%,transparent);font-weight:600}
+@media(max-width:600px){table{font-size:13.5px}th,td{padding:8px 5px}}
+.next{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:20px;border-top:2px solid var(--ink)}
+.next a{font-weight:600;text-decoration:none;font-size:17px}
+.next a:hover{color:var(--brick)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#">Rohit Vinod</a>
+  <nav class="links" aria-label="Sections">
+    <a href="#work">Work</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn" href="Rohit_Vinod_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+</div></header>
+
+<main>
+<div class="home" id="home">
+<section class="band"><div class="wrap">
+  <div class="hero">
+    <div>
+      <h1 class="name">Rohit Vinod</h1>
+      <p class="pitch">Business analyst who turns messy data into <em>decisions leaders act on.</em></p>
+      <p class="intro">Final-year B.Tech in Data Science &amp; Engineering at MIT Manipal, with a minor in Corporate Communication. Two internships delivering analysis to leadership, in automotive sales and aviation. I structure problems, build the model or dashboard that answers them, and present the answer in plain language.</p>
+      <div class="ctas">
+        <a class="btn main" href="Rohit_Vinod_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="btn" href="#work">See case studies</a>
+        <a class="btn" href="https://www.linkedin.com/in/rohit-vinod-89466a381/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <aside class="card me" aria-label="Availability">
+      <img src="photo.webp" alt="Portrait of Rohit Vinod" width="96" height="96">
+      <div class="avail"><span class="dot" aria-hidden="true"></span><span><b>Available for a 4–6 month internship from January 2027.</b> Open to a pre-placement offer.</span></div>
+        <dl class="facts">
+          <dt>Roles</dt><dd>Analytics, consulting, business and sales operations, data science</dd>
+          <dt>Where</dt><dd>Anywhere in India, or remote</dd>
+          <dt>Graduating</dt><dd>June 2027</dd>
+        </dl>
+    </aside>
+  </div>
+
+  <div class="ledger" role="table" aria-label="Selected results">
+    <div class="lhead"><h2>Selected results</h2><span>Each figure links to the full case</span></div>
+    <a class="row" href="#case-vision-honda" role="row">
+      <div class="who" role="cell"><strong>Vision Honda</strong><span>Business analyst intern, 2026</span></div>
+      <div class="what" role="cell">Rebuilt the sales team's manual reporting workflow and moved it to a Power BI dashboard</div>
+      <div class="fig-big" role="cell">~30%<small>less reporting effort</small></div>
+      <div class="arrow" aria-hidden="true">→</div>
+    </a>
+    <a class="row" href="#case-flightsense" role="row">
+      <div class="who" role="cell"><strong>Launched Global</strong><span>AI intern, 2025</span></div>
+      <div class="what" role="cell">Flight-delay model shipped as a dashboard for non-technical staff</div>
+      <div class="fig-big" role="cell">34%<small>fewer missed delays</small></div>
+      <div class="arrow" aria-hidden="true">→</div>
+    </a>
+    <a class="row" href="#case-credit-risk" role="row">
+      <div class="who" role="cell"><strong>Credit risk policy</strong><span>Case study, synthetic data</span></div>
+      <div class="what" role="cell">Two underwriting rules tested on a 5,000-account loan book</div>
+      <div class="fig-big" role="cell">+$3.7M<small>swing in net margin</small></div>
+      <div class="arrow" aria-hidden="true">→</div>
+    </a>
+    <a class="row" href="https://github.com/Rohit-968/Drive-control-room_AI-campus-hiring" target="_blank" rel="noopener" role="row">
+      <div class="who" role="cell"><strong>Drive Control Room</strong><span>Self-initiated build</span></div>
+      <div class="what" role="cell">One-click campus hiring pipeline: 1,082 raw rows to 42 booked interviews</div>
+      <div class="fig-big" role="cell">~100 h<small>of manual work replaced</small></div>
+      <div class="arrow" aria-hidden="true">↗</div>
+    </a>
+  </div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+  <div class="shead"><h2>Case studies</h2><p>Three pieces of work written up the way I would brief a client: the problem, what I did, what changed, and what I would do next.</p></div>
+  <div class="cases">
+    <a class="case" href="#case-vision-honda"><span class="k">Sales analytics · Internship</span><h3>Showing a dealership where its sales were really coming from</h3><p>Reporting workflow audit, a three-page Power BI dashboard and a competitor pricing brief for leadership.</p><div class="res"><b>~30%</b><span>less manual reporting</span></div></a>
+    <a class="case" href="#case-flightsense"><span class="k">Predictive analytics · Internship</span><h3>Flagging late flights before the delay starts</h3><p>Stakeholder discovery, three models benchmarked, and a dashboard that gives each flight a delay probability.</p><div class="res"><b>93.1%</b><span>accuracy, XGBoost</span></div></a>
+    <a class="case" href="#case-credit-risk"><span class="k">Risk strategy · Case study</span><h3>Two rules that turn a loss-making loan book profitable</h3><p>Risk segmentation, a 35-cohort matrix and a live policy simulator a credit committee can test.</p><div class="res"><b>76.6% → 6.3%</b><span>high-risk share of approvals</span></div></a>
+  </div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+  <div class="shead"><h2>Experience</h2><p>Internships where the output was a recommendation to leadership, not just a model.</p></div>
+  <div class="xp">
+    <div class="job"><div class="when"><b>Jun – Jul 2026</b>Kochi, India</div><div>
+      <h3>Business Analyst Intern, Sales · Vision Honda (Vision Motors Pvt. Ltd.)</h3>
+      <ul>
+        <li>Audited the sales team's reporting workflow end to end with the people who ran it, documented data-integrity gaps and rebuilt it as a repeatable process, cutting manual reporting effort by about 30% and turnaround by about 25%.</li>
+        <li>Modelled invoiced sales (Power Query, star schema, DAX) into a three-page Power BI sales and channel dashboard that surfaced three year-on-year decline patterns spreadsheet reporting had missed.</li>
+        <li>Researched competitor pricing across 5 vehicle segments, mapped the model portfolio on a BCG growth-share matrix and presented the brief to leadership, shaping inventory-mix and promotional-timing decisions.</li>
+      </ul></div></div>
+    <div class="job"><div class="when"><b>Jun – Aug 2025</b>Bangalore, remote</div><div>
+      <h3>AI Intern · Launched Global</h3>
+      <ul>
+        <li>Ran a needs assessment with operations and commercial stakeholders, then validated solution assumptions against two real-world operating constraints.</li>
+        <li>Built FlightSense, a flight-delay prediction tool: benchmarked three models and selected XGBoost (93.1% accuracy, 34% fewer missed delays than a logistic baseline), shipped as a Streamlit dashboard giving non-technical users per-flight delay probabilities.</li>
+        <li>Analysed 10,000+ live airline pricing records and turned model output into plain-language pricing recommendations for leadership, tied to commercial KPIs.</li>
+      </ul></div></div>
+    <div class="job"><div class="when"><b>Aug 2023 – Jun 2027</b>Manipal, India</div><div>
+      <h3>B.Tech, Data Science &amp; Engineering · Manipal Institute of Technology, MAHE</h3>
+      <p class="soft" style="margin:8px 0 0">Minor in Corporate Communication. Coursework in machine learning, database systems, big data analytics and data visualisation. Indo-French joint workshop with the University of Rennes.</p>
+    </div></div>
+  </div>
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+  <div class="shead"><h2>More projects</h2><p>Self-directed work across analytics, BI and automation. Every one has its code and write-up on GitHub.</p></div>
+  <div class="grid" id="projGrid"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <div class="shead"><h2>How I work</h2><p>I start from the decision someone has to make, then pick the lightest tool that answers it. Usually that is SQL, Excel or Power BI; sometimes it is a model.</p></div>
+  <div class="skills">
+    <div><h3>Analytics &amp; BI</h3><ul><li>SQL</li><li>Advanced Excel: PivotTables, Power Query, INDEX-MATCH, SUMIFS</li><li>Power BI and DAX, Tableau</li><li>Python (pandas), statistics, A/B testing</li><li>Dashboards and KPI reporting</li></ul></div>
+    <div><h3>Business &amp; strategy</h3><ul><li>Structured problem-solving (MECE)</li><li>Market and competitor research</li><li>Financial analysis and scenario modelling</li><li>Customer segmentation, churn and retention</li><li>Pricing analysis, process improvement</li></ul></div>
+    <div><h3>Communication &amp; AI</h3><ul><li>Executive presentations and data storytelling</li><li>Stakeholder management, requirements gathering</li><li>Business writing; 8 years of Toastmasters</li><li>Generative AI (Claude, Copilot), prompt design</li><li>Workflow automation</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band" id="research"><div class="wrap two">
+  <div class="paper">
+    <h2 style="margin-bottom:20px">Research</h2>
+    <h3>Perceived benefits and dependency concerns: university students' views on generative AI in academic writing</h3>
+    <p class="soft">Rohit Vinod and Abhay Vineetha Anil (co-first authors), Anoop B N, Bharath Suresh Kumar. Manipal Institute of Technology. Manuscript in preparation.</p>
+    <p>A survey of 286 engineering students tested whether the "benefits" students report from AI writing tools are really separate things. Mostly they are not: one general appraisal of AI drove four of the five measures, while worry about dependency stood apart. AI use was linked to perceived writing improvement mainly through the sense of being scaffolded, and no machine-learning model beat a linear regression out of sample.</p>
+    <div class="stats"><div><b>286</b><span>respondents</span></div><div><b>5</b><span>constructs modelled</span></div><div><b>.59</b><span>out-of-sample R²</span></div></div>
+    <p class="soft" style="font-size:15px">Methods: confirmatory factor analysis with split-sample validation, bifactor and response-style models, structural equation modelling, latent profile analysis, and an ML robustness check.</p>
+  </div>
+  <div>
+    <h2 style="margin-bottom:20px">Beyond the desk</h2>
+    <ul class="creds">
+      <li><b>Toastmasters International, 8 years</b><span>3rd place, regional</span></li>
+      <li>Club Grammarian; co-designed a storytelling session on eight narrative techniques<span></span></li>
+      <li><b>McKinsey Forward Program</b><span>2026</span></li>
+      <li>Indo-French joint workshop, MIT Manipal × University of Rennes<span></span></li>
+      <li>LVMH and Louis Vuitton brand strategy case, team presentation to faculty<span>2026</span></li>
+      <li>MIT Manipal football team; half-marathon finisher<span></span></li>
+      <li>English (fluent), Malayalam (native), Hindi (conversational)<span></span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="credentials"><div class="wrap">
+  <div class="shead"><h2>Credentials</h2><p>Each one links to its certificate.</p></div>
+  <div class="two">
+    <div><h3>Consulting &amp; finance</h3><ul class="creds" id="credA"></ul></div>
+    <div><h3>Data &amp; AI</h3><ul class="creds" id="credB"></ul></div>
+  </div>
+</div></section>
+</div>
+
+<!-- case: Vision Honda -->
+<article class="cs band" id="case-vision-honda" hidden><div class="wrap">
+  <a class="back" href="#work">← All work</a>
+  <h1>Showing a dealership where its sales were really coming from</h1>
+  <div class="meta"><div><span>Role</span><b>Business Analyst Intern, Sales</b></div><div><span>Organisation</span><b>Vision Honda, Kochi</b></div><div><span>When</span><b>Jun – Jul 2026</b></div><div><span>Tools</span><b>Power BI, DAX, Power Query, Excel</b></div></div>
+  <div class="story">
+    <h2>The problem</h2><div><p>The sales team built its reports by hand from spreadsheet exports. Each cycle cost hours, data-integrity gaps crept in, and the reports showed totals rather than trends, so it was hard for leadership to see which models and lead sources were slipping.</p></div>
+    <h2>What I did</h2><div><ol>
+      <li>Sat with the people who produced the reports, mapped the workflow end to end and documented where the data broke. Then rebuilt it as a repeatable process.</li>
+      <li>Modelled 1,407 invoiced sales (January 2022 to March 2025, 12 models, 22 lead sources) in Power Query as a star schema with a DAX date table, and built a three-page Power BI dashboard: executive overview, channel effectiveness, and the model portfolio on a BCG growth-share matrix.</li>
+      <li>Researched competitor pricing across 5 vehicle segments and presented the brief to leadership.</li>
+    </ol></div>
+    <h2>The result</h2><div><p>Manual reporting effort fell by about 30% and turnaround by about 25%. The dashboard surfaced three year-on-year decline patterns that the spreadsheet reports had missed, and the competitor brief fed into inventory-mix and promotional-timing decisions.</p></div>
+  </div>
+  <div class="chart">
+    <h3>Buyers moved from sedans to compact SUVs</h3>
+    <p class="soft" style="margin:0">Invoiced units by segment, calendar 2022 against 2024</p>
+    <div class="key"><span><i></i>2022</span><span><i class="b"></i>2024</span></div>
+    <div id="segChart"></div>
+    <p class="note">Source: the anonymised invoice records behind the dashboard (1,407 sales). 2025 is left out because the data ends in March.</p>
+  </div>
+  <div class="chart">
+    <h3>Dealer-owned digital and referrals brought in 58% of sales</h3>
+    <p class="soft" style="margin:0">Share of invoiced units by lead channel, January 2022 to March 2025</p>
+    <div class="bars" id="chanChart" style="margin-top:16px"></div>
+    <p class="note">Unit counts are from the dealership records. The dashboard's revenue and cost-per-lead views use clearly labelled pricing assumptions, so they are not shown here.</p>
+  </div>
+  <div class="story">
+    <h2>What I'd do next</h2><div><p>Add enquiry-to-invoice conversion by channel, which the invoice data alone cannot show, and track the SUV shift month by month so stock orders follow it.</p><p><a href="https://github.com/Rohit-968/Honda-Dealership-Sales-Channel-Performance-Diagnostics" target="_blank" rel="noopener">Dashboard file and write-up on GitHub ↗</a></p></div>
+  </div>
+  <div class="next"><a href="#work">← All work</a><a href="#case-flightsense">Next: Flagging late flights →</a></div>
+</div></article>
+
+<!-- case: FlightSense -->
+<article class="cs band" id="case-flightsense" hidden><div class="wrap">
+  <a class="back" href="#work">← All work</a>
+  <h1>Flagging late flights before the delay starts</h1>
+  <div class="meta"><div><span>Role</span><b>AI Intern</b></div><div><span>Organisation</span><b>Launched Global (remote)</b></div><div><span>When</span><b>Jun – Aug 2025</b></div><div><span>Tools</span><b>Python, XGBoost, scikit-learn, Streamlit</b></div></div>
+  <div class="story">
+    <h2>The problem</h2><div><p>Delay information usually reaches operations teams and passengers after the delay has already begun. The brief was an early, per-flight warning that non-technical staff could read without help, plus pricing recommendations from live fare data.</p></div>
+    <h2>What I did</h2><div><ol>
+      <li>Ran a needs assessment with operations and commercial stakeholders to pin down what a useful warning looks like, and validated our assumptions against two real-world operating constraints.</li>
+      <li>Engineered the signals that carry the prediction: time of day, weekday, month and holiday proximity; each route's historical delay; each carrier's rolling 30-day on-time rate; an airport congestion index; and whether the incoming aircraft was already late on its previous leg.</li>
+      <li>Benchmarked three models against a logistic-regression baseline and chose XGBoost.</li>
+      <li>Shipped it as a Streamlit dashboard: enter a flight, get its delay probability, and compare airlines, routes and airports.</li>
+      <li>Analysed 10,000+ live airline pricing records and turned the output into plain-language pricing recommendations tied to commercial KPIs.</li>
+    </ol></div>
+    <h2>The result</h2><div><p>XGBoost reached 93.1% accuracy and caught 34% more of the delays that the baseline missed. Staff with no modelling background could use the dashboard directly.</p></div>
+  </div>
+  <div class="chart">
+    <h3>XGBoost led on accuracy, precision and error</h3>
+    <p class="soft" style="margin:0">Held-out test results for the three candidate models</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Model</th><th class="n">Accuracy</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">Error (RMSE)</th></tr></thead>
+      <tbody>
+        <tr><td>Random forest</td><td class="n">91.3%</td><td class="n">89.7%</td><td class="n">88.4%</td><td class="n">12.6 min</td></tr>
+        <tr><td>Neural network</td><td class="n">92.4%</td><td class="n">90.5%</td><td class="n">91.3%</td><td class="n">11.4 min</td></tr>
+        <tr class="hi"><td>XGBoost (chosen)</td><td class="n">93.1%</td><td class="n">91.2%</td><td class="n">90.8%</td><td class="n">10.2 min</td></tr>
+      </tbody></table></div>
+    <p class="note">The neural network had slightly higher recall, but XGBoost was more accurate, made smaller timing errors and is easier to explain to an operations team.</p>
+  </div>
+  <div class="story">
+    <h2>What I'd do next</h2><div><p>Add weather feeds, and set the alert threshold with the operations team using the cost of a missed delay against the cost of a false alarm.</p><p>The XGBoost model was built for the internship and is not public. <a href="https://github.com/Rohit-968/FlightSense_AI-Powered_Flight_Delay_Prediction" target="_blank" rel="noopener">A baseline version of the project is on GitHub ↗</a></p></div>
+  </div>
+  <div class="next"><a href="#case-vision-honda">← Previous: Dealership sales</a><a href="#case-credit-risk">Next: Credit risk policy →</a></div>
+</div></article>
+
+<!-- case: credit risk -->
+<article class="cs band" id="case-credit-risk" hidden><div class="wrap">
+  <a class="back" href="#work">← All work</a>
+  <h1>Two rules that turn a loss-making loan book profitable</h1>
+  <div class="meta"><div><span>Type</span><b>Self-initiated case study</b></div><div><span>Data</span><b>5,000 synthetic accounts, seeded</b></div><div><span>Focus</span><b>Risk segmentation, scenario modelling</b></div><div><span>Built with</span><b>HTML, JavaScript, SVG</b></div></div>
+  <div class="story">
+    <h2>The problem</h2><div><p>A retail lender approves everyone. With no floor on credit score, late payments or debt load, 76.6% of its 5,000 accounts sit in high-risk tiers and the book loses $2.41M. The question for a credit committee: which rules fix it, and what do they cost in lost volume?</p></div>
+    <h2>What I did</h2><div><ol>
+      <li>Segmented the book by credit-score band, late payments, debt-to-income, age and employment, and mapped 35 risk cohorts to see where losses concentrate.</li>
+      <li>Built a policy simulator: three sliders that instantly recompute approval rate, risk exposure and net margin, so the trade-off is a number rather than an opinion.</li>
+      <li>Set the unit economics openly: +$1,200 for each good loan, −$800 for each high-risk default, −$6,000 for each fraud.</li>
+      <li>Stress-tested threshold combinations across the whole book to find the simplest policy that works.</li>
+    </ol></div>
+    <h2>The result</h2><div><p>Two rules, a credit score of at least 580 and no more than 3 late payments, cut the high-risk share of approvals from 76.6% to 6.3% and move net margin from −$2.41M to +$1.33M. Adding a third rule on debt-to-income lowers volume and margin without meaningfully lowering risk, so I recommended stopping at two.</p></div>
+  </div>
+  <div class="chart">
+    <h3>Two rules beat three</h3>
+    <p class="soft" style="margin:0">Each policy run against the full 5,000-account book</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Policy</th><th class="n">Approved</th><th class="n">High-risk share</th><th class="n">Net margin</th></tr></thead>
+      <tbody>
+        <tr><td>Approve everyone (today)</td><td class="n">100%</td><td class="n">76.6%</td><td class="n">−$2.41M</td></tr>
+        <tr class="hi"><td>Score ≥ 580, late payments ≤ 3</td><td class="n">25.0%</td><td class="n">6.3%</td><td class="n">+$1.33M</td></tr>
+        <tr><td>Same, plus debt-to-income ≤ 45%</td><td class="n">23.6%</td><td class="n">6.1%</td><td class="n">+$1.26M</td></tr>
+      </tbody></table></div>
+    <div id="riskChart" style="margin-top:22px"></div>
+    <p class="note">Figures recomputed from the project's seeded dataset with the simulator's own formula. The data is synthetic, built to mirror a real retail book.</p>
+  </div>
+  <div class="story">
+    <h2>What I'd do next</h2><div><p>Price risk instead of only rejecting it: a higher rate for the 580 to 620 band could win back volume. On a real book I would also back-test the rules on past vintages.</p><p><a href="https://github.com/Rohit-968/Credit_Risk_Portfolio_Analysis" target="_blank" rel="noopener">Simulator and code on GitHub ↗</a></p></div>
+  </div>
+  <div class="next"><a href="#case-flightsense">← Previous: Flagging late flights</a><a href="#work">All work →</a></div>
+</div></article>
+</main>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Hiring an analyst for January 2027?</h2>
+    <p style="margin-top:16px">I'm looking for a 4–6 month internship in analytics, consulting or business operations, in India or remote, ideally with a path to a full-time offer. I reply within a day.</p>
+  </div>
+  <div class="clist">
+    <a href="mailto:rohitvxz@gmail.com">Email <span>rohitvxz@gmail.com</span></a>
+    <a href="https://www.linkedin.com/in/rohit-vinod-89466a381/" target="_blank" rel="noopener">LinkedIn <span>in/rohit-vinod-89466a381</span></a>
+    <a href="https://github.com/Rohit-968" target="_blank" rel="noopener">GitHub <span>Rohit-968</span></a>
+    <a href="Rohit_Vinod_CV.pdf" target="_blank" rel="noopener">CV <span>PDF, one page</span></a>
+  </div>
+</div></section>
+<footer><span>Rohit Vinod · Manipal, India</span><span>Built by hand in HTML and CSS. No tracking.</span></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GH='https://github.com/Rohit-968/';
+const projects=[
+  ['Drive Control Room','AI-assisted campus hiring pipeline. Cleans and dedupes 1,082 applications, scores 1,024 candidates with explainable weights, books 42 interviews across 6 panels and drafts 963 personalised emails, with a human review queue.','JavaScript · Claude · automation','Drive-control-room_AI-campus-hiring'],
+  ['CartIQ','Customer segmentation on Instacart orders. The top 10% of shoppers place about 40% of orders; the retention plan uses a 30-day churn signal, a 21-day win-back email and a Sunday-morning promotion window.','Python · SQL · Streamlit','Retail_Intelligence_from_Instacart_Transactions'],
+  ['HealthCost Lens','Medicare cost and fraud analysis on 9.8M CMS records over a 3-node Hadoop cluster. Found over 40% payout variation for identical procedures across states.','PySpark · SparkSQL · MLlib','Healthcare_Cost_Lens'],
+  ['E-commerce sales dashboard','A multi-region sales command centre built entirely in Excel, so any stakeholder can explore revenue, margin and seasonality without SQL or a BI licence.','Excel · PivotTables · Power Query','Global-E-Commerce-Sales-Performance-Dashboard'],
+  ['UrbanLens','Which signals predict where property value concentrates: infrastructure spend, zoning and socio-economic factors across 12,487 records.','Python · gradient boosting','UrbanLens-Urban-Growth-Intelligence-Real-Estate-Analytics'],
+  ['CampusFind','A normalised (3NF) relational database that lets students find and compare local services with SQL queries.','SQL · relational design','CampusFind-Student_Services_Relational_Database'],
+  ['Bayesian poker agent','Heads-up poker agent that updates beliefs about the opponent with Bayes\' theorem. Over 1,500 hands it won 4.47 chips per hand, with a 95% interval entirely above zero.','Python · probability · Flask','Bayesian_Poker_Learning_Agent'],
+  ['Global AQI forecasting','Air-quality forecasting that benchmarks LSTM, CNN and Transformer models, served as an interactive app.','Python · TensorFlow · Streamlit','Global_AQI_Web_Analysis']
+];
+document.getElementById('projGrid').innerHTML=projects.map(p=>`<div class="proj"><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p><div class="tools">${esc(p[2])}</div><a class="more" href="${GH+esc(p[3])}" target="_blank" rel="noopener">View on GitHub ↗</a></div>`).join('');
+
+const C='certificates/';
+const credA=[['McKinsey Forward Program','McKinsey & Company',''],['Strategy Consulting job simulation','BCG, Forage','BCG_-Strategy_Consulting_Job_Simulation.pdf'],['Management Consulting job simulation','PwC, Forage','PwC-Management_Consulting.pdf'],['Data Analytics job simulation','Deloitte, Forage','Deloitte-Data_Analytics_Job_Simulation.pdf'],['Risk job simulation','Goldman Sachs, Forage','Goldman_Sachs-Risk.pdf'],['Global Markets Sales & Trading job simulation','Bank of America, Forage','Bank_of_America-Global_Markets_Sales_and_Trading_Analyst_Job.pdf'],['Business Growth Strategy','UVA Darden','Business_Growth_Strategy-University_of_Virginia.pdf'],['Fundamentals of Financial Analysis','London Business School','Fundamentals_of_Financial_Analysis_-_London_Business_School.pdf']];
+const credB=[['Data Engineering Professional Certificate','Snowflake','Snowflake-Data_Engineering.pdf'],['Advanced Data Analytics Capstone','Google','Google_Advanced_Data_Analytics.pdf'],['Data for Business Analysts Using Excel','Microsoft','Data_for_Business_Analysts_Using_Microsoft_Excel.pdf'],['Excel and Copilot Fundamentals','Microsoft','Microsoft-Excel_and_Copilot_Fundamentals.pdf'],['Copilot for Power BI','Microsoft','Microsoft-Copilot_for_Power_BI.pdf'],['Generative AI with Large Language Models','DeepLearning.AI & AWS','Generative_AI_with_Large_Language_Models.pdf'],['Generative AI: Introduction and Applications','IBM','IBM-Gen_AI.pdf']];
+const cl=a=>a.map(c=>`<li>${c[2]?`<a href="${C+esc(c[2])}" target="_blank" rel="noopener">${esc(c[0])}</a>`:esc(c[0])}<span>${esc(c[1])}</span></li>`).join('');
+document.getElementById('credA').innerHTML=cl(credA);
+document.getElementById('credB').innerHTML=cl(credB);
+
+/* dumbbell rows: [label, a, b, fmt] on a shared max */
+const dumb=(el,rows,max,fmt)=>{el.innerHTML=rows.map(r=>{const a=r[1]/max*100,b=r[2]/max*100;const lo=Math.min(a,b),hi=Math.max(a,b);return `<div class="db"><div>${esc(r[0])}</div><div class="track"><span class="seg" style="left:${lo}%;width:${hi-lo}%"></span><span class="pt" style="left:${a}%"></span><span class="pt b" style="left:${b}%"></span></div><div class="v">${fmt(r[1])} → <b>${fmt(r[2])}</b></div></div>`}).join('')};
+const seg=[['Compact SUV',12,194],['Sub-4m sedan',229,135],['Mid-size sedan',222,58],['Hatchback',59,0]];
+dumb(document.getElementById('segChart'),seg,240,v=>v.toLocaleString('en-IN'));
+const ch=[['Dealer-owned digital',423],['Referrals, all kinds',390],['Traditional advertising',235],['Outbound calls and SMS',227],['Other channels',132]];
+const tot=ch.reduce((s,r)=>s+r[1],0);
+document.getElementById('chanChart').innerHTML=ch.map((r,i)=>`<div class="br${i<2?' hi':''}"><div>${esc(r[0])}</div><div class="bar"><i style="width:${(r[1]/ch[0][1]*100).toFixed(1)}%"></i></div><div class="v">${Math.round(r[1]/tot*100)}% · ${r[1]}</div></div>`).join('');
+const rk=document.getElementById('riskChart');
+rk.innerHTML='<div class="key" style="margin-top:0"><span><i></i>Approve everyone</span><span><i class="b"></i>Two rules</span></div>';
+const rkBox=document.createElement('div');rk.appendChild(rkBox);
+dumb(rkBox,[['Approval rate',100,25.0],['High-risk share of approvals',76.6,6.3]],100,v=>v.toFixed(1)+'%');
+
+/* hash routing between the home page and case studies */
+const home=document.getElementById('home');
+const cases=[...document.querySelectorAll('.cs')];
+let lastHome=0;
+const route=()=>{
+  const h=location.hash.slice(1);
+  const c=cases.find(x=>x.id===h);
+  if(c){if(!home.hidden)lastHome=window.scrollY;home.hidden=true;cases.forEach(x=>x.hidden=x!==c);document.title=c.querySelector('h1').textContent+' · Rohit Vinod';window.scrollTo(0,0);return}
+  const wasCase=home.hidden;
+  home.hidden=false;cases.forEach(x=>x.hidden=true);document.title='Rohit Vinod, business analyst';
+  const t=h&&document.getElementById(h);
+  if(t)t.scrollIntoView();else if(wasCase)window.scrollTo(0,lastHome);
+};
+window.addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>
