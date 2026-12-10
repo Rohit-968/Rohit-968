@@ -8,7 +8,7 @@ Final-year B.Tech Data Science & Engineering, MIT Manipal (Class of 2027) · Min
 
 I turn messy business data into recommendations leaders act on: SQL and Excel for the analysis, Power BI for the story, Python when the problem needs it.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rohit--968.github.io%2FRohit--968-0F766E?style=flat-square)](https://rohit-968.github.io/Rohit-968/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rohit--968.github.io%2FRohit--968-818CF8?style=flat-square)](https://rohit-968.github.io/Rohit-968/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rohit_Vinod-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohit-vinod-89466a381/)
 [![Email](https://img.shields.io/badge/Email-rohitvxz%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rohitvxz@gmail.com)
 **Portfolio: [rohit-968.github.io/Rohit-968](https://rohit-968.github.io/Rohit-968/)** (case studies, CV and certificates)
