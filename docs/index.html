@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rohit Vinod, business analyst</title>
-<meta name="claude:search" content="Personal portfolio website of a business and data analyst: selected results in a ruled ledger, three case studies written as business stories, experience, projects, research, credentials and contact. Near-black background with indigo and teal accents, with light and dark themes. Also called a resume site or analyst portfolio.">
+<meta name="claude:search" content="Personal portfolio website of a business and data analyst: selected results in a ruled ledger, three case studies written as business stories, experience, projects, research, credentials and contact. Near-black background with indigo accents, with light and dark themes. Also called a resume site or analyst portfolio.">
 <meta name="description" content="Rohit Vinod: business analyst and final-year Data Science student at MIT Manipal. Case studies in sales analytics, flight-delay prediction and credit-risk policy. Available for a 4 to 6 month internship from January 2027.">
 <meta property="og:title" content="Rohit Vinod, business analyst">
 <meta property="og:description" content="Case studies in sales analytics, aviation and credit risk. Available for a 4 to 6 month internship from January 2027, India or remote.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rohit-968.github.io/Rohit-968/">
-<meta property="og:image" content="https://rohit-968.github.io/Rohit-968/og-image-dark.png">
+<meta property="og:image" content="https://rohit-968.github.io/Rohit-968/og-image-indigo.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Rohit Vinod, business analyst. Open to 4 to 6 month internships from January 2027.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Rohit Vinod, business analyst">
 <meta name="twitter:description" content="Case studies in sales analytics, aviation and credit risk. Available for a 4 to 6 month internship from January 2027, India or remote.">
-<meta name="twitter:image" content="https://rohit-968.github.io/Rohit-968/og-image-dark.png">
+<meta name="twitter:image" content="https://rohit-968.github.io/Rohit-968/og-image-indigo.png">
 <link rel="canonical" href="https://rohit-968.github.io/Rohit-968/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,10 +26,10 @@
 /* VOICE work: a consultant's engagement summary, calm, exact, evidence first
    IDEA the ruled results ledger at the front of a client report; every claim has a figure and a source
    PICTURE the impact ledger: four engagements, what changed, the result in large figures; case pages carry real charts
-   COLOUR near-black ground by default (light only on request), off-white ink, indigo for results and actions, teal for chart highlights, deep indigo contact band
+   COLOUR near-black ground by default (light only on request), off-white ink, indigo for results, actions and charts, deep indigo contact band
    TYPE Schibsted Grotesk 700 for display, Schibsted Grotesk 400/500 for text
-   LAYOUT laptop: name and pitch across the top with availability at right, ledger full width beneath; phone: stacked, ledger rows become cards */
-:root{color-scheme:dark;--bg:light-dark(#f6f7fb,#0a0b10);--ink:light-dark(#0d1020,#e8eaf2);--soft:light-dark(#4a5068,#9aa1b6);--panel:light-dark(#fff,#12141c);--rule:light-dark(#d9dcea,#252838);--brick:light-dark(#4338ca,#818cf8);--brick-ink:light-dark(#fff,#0a0b10);--tint:light-dark(#eef0fb,#161927);--teal:light-dark(#0f766e,#2dd4bf);--navy:light-dark(#1e1b4b,#1b1d3d);--navy-ink:#fff}
+   LAYOUT laptop: name and intro across the top with availability at right, ledger full width beneath; phone: stacked, ledger rows become cards */
+:root{color-scheme:dark;--bg:light-dark(#f6f7fb,#0a0b10);--ink:light-dark(#0d1020,#e8eaf2);--soft:light-dark(#4a5068,#9aa1b6);--panel:light-dark(#fff,#12141c);--rule:light-dark(#d9dcea,#252838);--brick:light-dark(#4f46e5,#6366f1);--brick-ink:#fff;--tint:light-dark(#eef0fb,#161927);--teal:light-dark(#4f46e5,#6366f1);--navy:light-dark(#312e81,#1e1b4b);--navy-ink:#fff}
 :root[data-theme=light]{color-scheme:light}
 @media(prefers-color-scheme:light){:root:not([data-theme]){color-scheme:dark}}
 :root[data-theme=dark]{color-scheme:dark}
@@ -65,9 +65,7 @@ p{margin:0 0 14px}
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(24px,4vw,64px);align-items:end}
 .name{font-size:clamp(46px,7.4vw,92px);line-height:.98;letter-spacing:-.035em}
-.pitch{font-size:clamp(22px,2.4vw,30px);line-height:1.25;letter-spacing:-.015em;font-weight:500;margin:18px 0 18px;max-width:28ch}
-.pitch em{font-style:normal;color:var(--brick)}
-.intro{max-width:62ch;color:var(--soft)}
+.intro{max-width:62ch;color:var(--soft);margin-top:24px;font-size:18px}
 .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .card{background:var(--panel);border:1px solid var(--rule);padding:20px}
 .me{display:grid;gap:16px;border-top:4px solid var(--brick)}
@@ -91,7 +89,7 @@ a.row:hover{background:var(--tint)}
 a.row:hover .arrow{color:var(--brick);transform:translateX(3px)}
 .who strong{display:block;font-size:17px}
 .who span,.what{font-size:15px;color:var(--soft)}
-.fig-big{font-size:clamp(28px,3.4vw,44px);font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--brick);white-space:nowrap}
+.fig-big{font-size:clamp(28px,3.4vw,44px);font-weight:700;letter-spacing:-.03em;line-height:1;color:light-dark(#4f46e5,#a5b4fc);white-space:nowrap}
 .fig-big small{font-size:15px;font-weight:500;color:var(--soft);letter-spacing:0;margin-left:6px;white-space:normal}
 .arrow{font-size:20px;transition:transform .15s;text-align:right}
 @media(max-width:720px){.row{grid-template-columns:minmax(0,1fr) 24px;gap:6px 12px}.row .fig-big{grid-column:1;grid-row:3}.row .what{grid-column:1}.row .arrow{grid-column:2;grid-row:1}}
@@ -102,10 +100,10 @@ a.row:hover .arrow{color:var(--brick);transform:translateX(3px)}
 .cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .case{display:flex;flex-direction:column;gap:12px;background:var(--panel);border:1px solid var(--rule);padding:24px;text-decoration:none;transition:border-color .15s,transform .15s}
 .case:hover{border-color:var(--brick);transform:translateY(-2px)}
-.case .k{font-size:14px;color:var(--teal);font-weight:600}
+.case .k{font-size:14px;color:light-dark(#4f46e5,#a5b4fc);font-weight:600}
 .case p{color:var(--soft);font-size:15.5px;margin:0}
 .case .res{margin-top:auto;padding-top:14px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:10px;align-items:baseline}
-.case .res b{font-size:28px;letter-spacing:-.02em;color:var(--brick);white-space:nowrap}
+.case .res b{font-size:28px;letter-spacing:-.02em;color:light-dark(#4f46e5,#a5b4fc);white-space:nowrap}
 .case .res span{font-size:14px;color:var(--soft);text-align:right}
 @media(max-width:960px){.cases{grid-template-columns:minmax(0,1fr)}}
 .xp{border-top:2px solid var(--ink)}
@@ -179,7 +177,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;
 .key i.b{background:var(--teal);border-color:var(--teal)}
 .bars .br{display:grid;grid-template-columns:190px minmax(0,1fr) 84px;gap:12px;align-items:center;padding:7px 0;font-size:15px}
 .bars .bar{height:18px;background:var(--rule)}
-.bars .bar i{display:block;height:100%;background:color-mix(in srgb,var(--brick) 35%,var(--rule))}
+.bars .bar i{display:block;height:100%;background:light-dark(#c7c9e6,#3a3d63)}
 .bars .br.hi .bar i{background:var(--teal)}
 .bars .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(max-width:560px){.db{grid-template-columns:minmax(0,1fr) auto}.db .track{grid-column:1/-1;grid-row:2}.bars .br{grid-template-columns:minmax(0,1fr) 70px}.bars .bar{grid-column:1/-1;grid-row:2}}
@@ -210,7 +208,6 @@ tr.hi td{background:color-mix(in srgb,var(--teal) 12%,transparent);font-weight:6
   <div class="hero">
     <div>
       <h1 class="name">Rohit Vinod</h1>
-      <p class="pitch">Business analyst who turns messy data into <em>decisions leaders act on.</em></p>
       <p class="intro">Final-year B.Tech in Data Science &amp; Engineering at MIT Manipal, with a minor in Corporate Communication. Two internships delivering analysis to leadership, in automotive sales and aviation. I structure problems, build the model or dashboard that answers them, and present the answer in plain language.</p>
       <div class="ctas">
         <a class="btn main" href="Rohit_Vinod_CV.pdf" target="_blank" rel="noopener">Download CV</a>
