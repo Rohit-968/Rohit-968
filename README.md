@@ -38,7 +38,7 @@ I turn messy business data into recommendations leaders act on: SQL and Excel fo
 | 🚗 [**Dealership Sales & Channel Diagnostics**](https://github.com/Rohit-968/Honda-Dealership-Sales-Channel-Performance-Diagnostics) | Which models and lead channels actually earn their spend? | 3-page Power BI dashboard on 1,407 invoices; BCG matrix shows a saturated, Cash-Cow portfolio | Power BI, DAX, Power Query |
 | 🛒 [**CartIQ: Instacart retail intelligence**](https://github.com/Rohit-968/Retail_Intelligence_from_Instacart_Transactions) | Who are the loyal customers and when do they churn? | RFM loyalty tiers, basket-affinity rules and a 21-day win-back retention playbook | Python, pandas, SQL |
 | 🎓 [**Drive Control Room**](https://github.com/Rohit-968/Drive-control-room_AI-campus-hiring) | Can a campus hiring drive run as one pipeline? | 1,082 rows → 42 interviews booked + 963 personalised emails in under a second (~100 manual hours) | JavaScript, Claude |
-| 📊 [**Global E-Commerce Sales Dashboard**](https://github.com/Rohit-968/Global-E-Commerce-Sales-Performance-Dashboard) | Where do revenue and margin concentrate? | One-screen Excel command centre for regions, categories and seasonality | Excel, PivotTables, Power Query |
+| 📊 [**Global E-Commerce Sales Dashboard**](https://github.com/Rohit-968/Global-E-Commerce-Sales-Performance-Dashboard) | Where do revenue and margin concentrate? | One-screen Excel command centre for regions, categories and seasonality | Excel, PivotTables, INDEX-MATCH, SUMIFS |
 | 🏥 [**HealthCost Lens**](https://github.com/Rohit-968/Healthcare_Cost_Lens) | Where is Medicare billing anomalous or inequitable? | 9.8M CMS records on a 3-node Hadoop cluster; payout gaps of 40%+ for the same procedure | PySpark, SparkSQL, MLlib |
 
 <details>
