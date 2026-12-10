@@ -1,158 +1,71 @@
 <div align="center">
 
-<!-- Animated Header Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20&height=180&section=header&text=Rohit%20Vinod&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Data%20Engineer%20%E2%80%A2%20ML%20Practitioner%20%E2%80%A2%20Big%20Data%20Analyst&descAlignY=52&descSize=16"/>
+# Rohit Vinod
 
-<!-- Typing animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+pipelines+that+process+millions+of+rows;Turning+raw+data+into+business+decisions;Apache+Spark+%7C+ML+%7C+Full-Stack+Analytics;From+schema+design+to+Streamlit+dashboards" alt="Typing SVG" />
-</a>
+**Business Analyst · Analytics, Strategy & Operations**
 
-<br/>
+Final-year B.Tech Data Science & Engineering, MIT Manipal (Class of 2027) · Minor in Corporate Communication
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rohit%20Vinod-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohit-vinod-89466a381/)
-[![GitHub](https://img.shields.io/badge/GitHub-Rohit--968-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rohit-968)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+I turn messy business data into recommendations leaders act on: SQL and Excel for the analysis, Power BI for the story, Python when the problem needs it.
 
-</div>
-
----
-
-## 🧠 About Me
-
-```python
-rohit = {
-    "role"        : ["Data Engineer", "ML Practitioner", "Business Analyst"],
-    "education"   : "B.Tech — Manipal Academy of Higher Education (2026)",
-    "focus"       : ["Big Data Pipelines", "Predictive Modeling", "Visual Analytics"],
-    "tools"       : ["Apache Spark", "Hadoop", "Python", "SQL", "Power BI", "Streamlit"],
-    "currently"   : "Building distributed systems that turn 9.8M+ records into decisions",
-}
-```
-
-I build **end-to-end data systems** — from distributed ingestion on Hadoop clusters to ML models and interactive dashboards that non-technical stakeholders can actually use. My work sits at the intersection of **engineering rigor** and **business impact**.
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏥 HealthcareCost Lens
-**Distributed pipeline · 9.8M CMS Medicare records**
-
-Detects billing fraud, geographic inequity, and access gaps across a 3-node Hadoop cluster. SparkSQL queries expose a **z-score of 198** on one Texas provider and **>40% payout variation** for identical procedures across states.
-
-`Apache Spark` `PySpark` `HDFS` `MLlib` `Streamlit`
-
-[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github)](https://github.com/Rohit-968)
-
-</td>
-<td width="50%" valign="top">
-
-### ✈️ FlightSense
-**ML pipeline · Flight delay prediction**
-
-XGBoost model achieving **93.1% accuracy** on historical aviation data, outperforming logistic regression baseline by +18.4%. Features engineered from cascading delays, carrier performance, and airport congestion signals.
-
-`XGBoost` `Random Forest` `Streamlit` `Scikit-learn`
-
-[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github)](https://github.com/Rohit-968)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏙️ UrbanLens
-**Geospatial analytics · 12,487 property records**
-
-Identifies high-growth urban regions by modeling infrastructure spend, zoning type, and socio-economic signals as leading indicators of property appreciation. Gradient Boosting achieves **R² = 0.87**.
-
-`XGBoost` `Pandas` `Seaborn` `Plotly` `Jupyter`
-
-[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github)](https://github.com/Rohit-968)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛒 CartIQ
-**Retail intelligence · Instacart transaction data**
-
-Full EDA pipeline on millions of grocery orders — segments customers into loyalty tiers, surfaces reorder champions, and flags churn signals at the 21-day inactivity mark.
-
-`Pandas` `Plotly` `SQL` `Streamlit` `Scikit-learn`
-
-[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github)](https://github.com/Rohit-968)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
-![SQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-**Big Data & ML**
-
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-**Visualization & Dashboards**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-3E6B9C?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-**Tools & Environments**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-coming_soon-111111?style=flat-square)](PORTFOLIO_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rohit_Vinod-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohit-vinod-89466a381/)
+[![Email](https://img.shields.io/badge/Email-rohitvxz%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rohitvxz@gmail.com)
+![Open to](https://img.shields.io/badge/Open_to-Jan–Jun_2027_internships_·_India_/_Remote-1E7A49?style=flat-square)
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+### Experience
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rohit-968&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-</div>
+**Business Analyst Intern, Sales · Vision Honda (Vision Motors Pvt. Ltd.), Kochi** · Jun–Jul 2026
+- Rebuilt the sales team's reporting workflow into a repeatable process, cutting manual reporting effort **~30%** and turnaround **~25%**.
+- Modelled FY2022–FY2025 invoiced sales (Power Query, star schema, DAX) into a three-page Power BI dashboard that surfaced **3 year-on-year decline patterns** the spreadsheets had missed. → [dashboard repo](https://github.com/Rohit-968/Honda-Dealership-Sales-Channel-Performance-Diagnostics)
+- Researched competitor pricing across **5 vehicle segments**, mapped the portfolio on a BCG Growth–Share Matrix and presented the brief to leadership.
 
----
-
-## 🎯 What I'm Working On
-
-- 🔭 Scaling the HealthcareCost Lens pipeline to multi-year CMS cohorts (2018–2023)
-- 🌱 Learning Spark Structured Streaming for real-time fraud scoring
-- 🛠️ Adding SHAP explainability to ML models for stakeholder-facing output
-- 📊 Exploring GeoPandas + Folium for county-level geospatial visualizations
+**AI Intern · Launched Global, Bengaluru (remote)** · Jun–Aug 2025
+- Built FlightSense, a flight-delay prediction tool: benchmarked 3 models and selected XGBoost (**93.1% accuracy, 34% fewer missed delays** than a logistic baseline), shipped as a Streamlit dashboard for non-technical users.
+- Turned **10,000+ airline pricing records** into plain-language pricing recommendations for leadership.
 
 ---
 
+### Selected work
+
+| Project | Business question | Result | Stack |
+|---|---|---|---|
+| 💳 [**Credit Risk Policy Simulator**](https://github.com/Rohit-968/Credit_Risk_Portfolio_Analysis) | Which underwriting rules make a loss-making credit book profitable? | Two rules move a 5,000-account book from **−$2.4M to +$1.3M**; high-risk share **76.6% → 6.3%** | JavaScript, scenario modelling |
+| 🚗 [**Dealership Sales & Channel Diagnostics**](https://github.com/Rohit-968/Honda-Dealership-Sales-Channel-Performance-Diagnostics) | Which models and lead channels actually earn their spend? | 3-page Power BI dashboard on 1,407 invoices; BCG matrix shows a saturated, Cash-Cow portfolio | Power BI, DAX, Power Query |
+| 🛒 [**CartIQ: Instacart retail intelligence**](https://github.com/Rohit-968/Retail_Intelligence_from_Instacart_Transactions) | Who are the loyal customers and when do they churn? | RFM loyalty tiers, basket-affinity rules and a 21-day win-back retention playbook | Python, pandas, SQL |
+| 🎓 [**Drive Control Room**](https://github.com/Rohit-968/Drive-control-room_AI-campus-hiring) | Can a campus hiring drive run as one pipeline? | 1,082 rows → 42 interviews booked + 963 personalised emails in under a second (~100 manual hours) | JavaScript, Claude |
+| 📊 [**Global E-Commerce Sales Dashboard**](https://github.com/Rohit-968/Global-E-Commerce-Sales-Performance-Dashboard) | Where do revenue and margin concentrate? | One-screen Excel command centre for regions, categories and seasonality | Excel, PivotTables, Power Query |
+| 🏥 [**HealthCost Lens**](https://github.com/Rohit-968/Healthcare_Cost_Lens) | Where is Medicare billing anomalous or inequitable? | 9.8M CMS records on a 3-node Hadoop cluster; payout gaps of 40%+ for the same procedure | PySpark, SparkSQL, MLlib |
+
+<details>
+<summary>More projects</summary>
+
+- [FlightSense](https://github.com/Rohit-968/FlightSense_AI-Powered_Flight_Delay_Prediction): flight-delay EDA, baseline model and compensation-cost simulation
+- [UrbanLens](https://github.com/Rohit-968/UrbanLens-Urban-Growth-Intelligence-Real-Estate-Analytics): drivers of urban property value across 12,487 records
+- [CampusFind](https://github.com/Rohit-968/CampusFind-Student_Services_Relational_Database): 3NF PostgreSQL schema and query layer
+- [Global AQI Web Analysis](https://github.com/Rohit-968/Global_AQI_Web_Analysis): air-quality forecasting app
+- [Bayesian Poker Agent](https://github.com/Rohit-968/Bayesian_Poker_Learning_Agent): Bayesian opponent modelling, +4.47 chips/hand over 1,500 hands
+
+</details>
+
+---
+
+### Toolkit
+
+**Analysis & BI:** SQL · Advanced Excel (PivotTables, Power Query, INDEX-MATCH) · Power BI (DAX) · Tableau · Python (pandas)
+**Business:** structured problem-solving (MECE) · market & competitor research · financial analysis · scenario modelling · customer segmentation
+**Communication:** executive presentations · data storytelling · 8 years of Toastmasters (3rd place, regional public speaking)
+
+**Credentials:** McKinsey Forward Program · Forage job simulations (BCG Strategy, PwC Management Consulting, Goldman Sachs Risk, Deloitte Data Analytics, Bank of America S&T) · UVA Darden Business Growth Strategy · LBS Fundamentals of Financial Analysis · Snowflake Data Engineering · Microsoft Excel & Copilot for Power BI
+
+**Research:** co-first author, *Perceived Benefits and Dependency Concerns: University Students' Views on Generative AI in Academic Writing* (manuscript in preparation; 286-respondent survey, CFA and SEM).
+
+---
+
 <div align="center">
-
-<!-- Footer wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20&height=120&section=footer"/>
-
+<sub>Looking for a Jan–Jun 2027 internship in analytics, consulting, strategy or business operations, in India or remote. The fastest way to reach me is <a href="mailto:rohitvxz@gmail.com">email</a>.</sub>
 </div>
