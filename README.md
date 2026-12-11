@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Rohit Vinod, Business Analyst" width="100%"/>
+<img src="assets/header-clean.svg" alt="Rohit Vinod, Business Analyst" width="100%"/>
 
 B.Tech Data Science & Engineering, MIT Manipal (2027) · Minor in Corporate Communication
 
