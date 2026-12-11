@@ -1,8 +1,6 @@
 <div align="center">
 
-# Hi, I'm Rohit Vinod 👋
-
-### Business Analyst · Analytics, Strategy & Operations
+<img src="assets/header.svg" alt="Rohit Vinod, Business Analyst" width="100%"/>
 
 **B.Tech Data Science & Engineering, MIT Manipal ('27)** · Minor in Corporate Communication
 
@@ -13,7 +11,7 @@
 
 </div>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🙋 About me
 
@@ -22,7 +20,7 @@
 - 🎤 8 years of **Toastmasters** (3rd place, regional public speaking): comfortable presenting to leadership.
 - 🌐 Case studies, CV and certificates: **[rohit-968.github.io/Rohit-968](https://rohit-968.github.io/Rohit-968/)**
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ## 💼 Experience
 
@@ -35,7 +33,7 @@
 - Built FlightSense, a flight-delay prediction tool: benchmarked 3 models and selected XGBoost (**93.1% accuracy, 34% fewer missed delays** than a logistic baseline), shipped as a Streamlit dashboard for non-technical users.
 - Turned **10,000+ airline pricing records** into plain-language pricing recommendations for leadership.
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ## 📂 Selected work
 
@@ -59,7 +57,7 @@
 
 </details>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🧰 Toolkit
 
@@ -75,11 +73,11 @@
 
 ![MECE problem solving](https://img.shields.io/badge/MECE_problem_solving-7A5C12?style=for-the-badge&labelColor=0B0B0B) ![Market & competitor research](https://img.shields.io/badge/Market_%26_competitor_research-8C6D1F?style=for-the-badge&labelColor=0B0B0B) ![Financial analysis](https://img.shields.io/badge/Financial_analysis-A67C00?style=for-the-badge&labelColor=0B0B0B) ![Scenario modelling](https://img.shields.io/badge/Scenario_modelling-B8962E?style=for-the-badge&labelColor=0B0B0B) ![Customer segmentation](https://img.shields.io/badge/Customer_segmentation-C9A227?style=for-the-badge&labelColor=0B0B0B) ![Data storytelling](https://img.shields.io/badge/Data_storytelling-D4AF37?style=for-the-badge&labelColor=0B0B0B)
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🏅 Credentials
 
-| | |
+| Area | Highlights |
 |---|---|
 | 🧭 **Consulting & strategy** | McKinsey Forward Program · BCG Strategy and PwC Management Consulting job simulations (Forage) · UVA Darden Business Growth Strategy |
 | 💰 **Finance & risk** | LBS Fundamentals of Financial Analysis · Goldman Sachs Risk and Bank of America Global Markets job simulations (Forage) |
@@ -89,8 +87,8 @@
 
 Co-first author, *Perceived Benefits and Dependency Concerns: University Students' Views on Generative AI in Academic Writing* (manuscript in preparation; 286-respondent survey, CFA and SEM).
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 <div align="center">
-<sub>Open to internships and work · <a href="mailto:rohitvxz@gmail.com">rohitvxz@gmail.com</a></sub>
+<sub>✦ Open to internships and work · <a href="mailto:rohitvxz@gmail.com">rohitvxz@gmail.com</a></sub>
 </div>
