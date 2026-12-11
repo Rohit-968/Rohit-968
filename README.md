@@ -8,6 +8,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rohit_Vinod-B8962E?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=0B0B0B)](https://www.linkedin.com/in/rohit-vinod-89466a381/)
 [![Email](https://img.shields.io/badge/Email-rohitvxz%40gmail.com-B8962E?style=for-the-badge&logo=gmail&logoColor=D4AF37&labelColor=0B0B0B)](mailto:rohitvxz@gmail.com)
 
+<a href="https://rohit-968.github.io/Rohit-968/"><img src="assets/portfolio-preview.png" alt="Open the portfolio: case studies, CV and certificates" width="80%"/></a>
+
+<sub><i>Click the card to open the interactive portfolio. Try <kbd>Ctrl</kbd>/<kbd>⌘</kbd> + <kbd>K</kbd> there.</i></sub>
+
 
 </div>
 
