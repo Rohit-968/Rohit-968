@@ -51,7 +51,7 @@ p{margin:0 0 14px}
 .soft{color:var(--soft)}
 .label{font:500 12px/1.4 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
 .num{font-variant-numeric:tabular-nums lining-nums}
-.gold-text{background:linear-gradient(100deg,#a8862c 0%,#e9cf86 28%,#c9a54a 46%,#f3e0a6 60%,#b8923a 80%,#e2c579 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.gold-text{background:linear-gradient(100deg,#a8862c 0%,#e9cf86 28%,#c9a54a 46%,#f3e0a6 60%,#b8923a 80%,#e2c579 100%);background-size:220% 100%;padding-right:.1em;margin-right:-.1em;-webkit-background-clip:text;-webkit-box-decoration-break:clone;box-decoration-break:clone;background-clip:text;color:transparent}
 @media(prefers-reduced-motion:no-preference){.gold-text{animation:shimmer 9s ease-in-out infinite alternate}}
 @keyframes shimmer{to{background-position:100% 0}}
 
@@ -94,7 +94,7 @@ main,header,footer,.contact{position:relative;z-index:1}
 @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(201,165,74,0)}100%{box-shadow:0 0 0 0 rgba(201,165,74,0)}}
 .name{font-size:clamp(66px,14.5vw,228px);line-height:.86;letter-spacing:-.045em;font-weight:400}
 .name .l{display:block;overflow:hidden;padding-bottom:.06em}
-.name .l>span{display:inline-block}
+.name .l>span{display:inline-block;padding-right:.14em}
 .name .l:nth-child(2){font-style:italic;padding-left:clamp(0px,8vw,150px)}
 .js .name .l>span{transform:translateY(105%);transition:transform 1.25s var(--ease)}
 .js.ready .name .l>span{transform:none}
