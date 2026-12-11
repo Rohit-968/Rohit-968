@@ -34,7 +34,7 @@
 - Researched competitor pricing across **5 vehicle segments**, mapped the portfolio on a BCG Growth–Share Matrix and presented the brief to leadership.
 
 ✈️ **AI Intern · Launched Global, Bengaluru (remote)** · Jun–Aug 2025
-- Built FlightSense, a flight-delay prediction tool: benchmarked 3 models and selected XGBoost (**93.1% accuracy, 34% fewer missed delays** than a logistic baseline), shipped as a Streamlit dashboard for non-technical users.
+- Built FlightSense, a flight-delay prediction tool: benchmarked 3 models and selected XGBoost (**93.1% accuracy, 34% fewer missed delays** than a logistic baseline), shipped as a Streamlit dashboard for non-technical users. *(The internship model is not public; the repo holds a baseline version.)*
 - Turned **10,000+ airline pricing records** into plain-language pricing recommendations for leadership.
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
