@@ -183,13 +183,26 @@ tr.hi td{background:color-mix(in srgb,var(--teal) 12%,transparent);font-weight:6
 .next{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:20px;border-top:2px solid var(--ink)}
 .next a{text-decoration:none;font-size:17px}
 .next a:hover{color:var(--brick)}
+/* writing */
+.essays{border-top:2px solid var(--ink)}
+.essay{display:grid;grid-template-columns:150px minmax(0,1fr) 200px 28px;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.essay .d{font-size:15px;color:var(--soft);font-variant-numeric:tabular-nums}
+.essay h3{font-size:20px;margin-bottom:6px}
+.essay p{font-size:15.5px;color:var(--soft);margin:0;max-width:68ch}
+.essay .t{font-size:14px;color:var(--soft)}
+.essay .arrow{color:var(--soft)}
+a.essay:hover h3{color:var(--gold-hi)}
+a.essay:hover .arrow{color:var(--brick);transform:translateX(3px)}
+.wfoot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:28px}
+.wfoot p{margin:0;font-size:15px;color:var(--soft);max-width:60ch}
+@media(max-width:760px){.essay{grid-template-columns:minmax(0,1fr) 24px;gap:4px 12px}.essay .d,.essay .t{grid-column:1}.essay .arrow{grid-column:2;grid-row:1}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#">Rohit Vinod</a>
   <nav class="links" aria-label="Sections">
-    <a href="#work">Work</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+    <a href="#work">Work</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#writing">Writing</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
   </nav>
   <a class="btn" href="Rohit_Vinod_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
 </div></header>
@@ -306,6 +319,19 @@ tr.hi td{background:color-mix(in srgb,var(--teal) 12%,transparent);font-weight:6
       <li>English (fluent), Malayalam (native), Hindi (conversational)<span></span></li>
     </ul>
   </div>
+</div></section>
+
+<section class="band" id="writing"><div class="wrap">
+  <div class="shead"><h2>Writing</h2><p><i>First Principles</i> is where I write on markets, work and decision-making: corporate case studies, risk, and how pressure shapes judgement. Each piece is dated and argues one point.</p></div>
+  <div class="essays">
+    <a class="essay" href="https://screeching-broccoli-e0c.notion.site/Perceived-Benefits-and-Dependency-Concerns-43451466862c810fb434ee238b919883" target="_blank" rel="noopener"><span class="d">15 Nov 2026</span><div><h3>What students really gain from AI writing tools, and where dependency fits</h3><p>A plain-language summary of my co-authored survey of 286 students: one general view of AI drives most of the “benefits” they report, while worry about dependency stands apart.</p></div><span class="t">Research summary</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="essay" href="https://screeching-broccoli-e0c.notion.site/PNC-How-a-Main-Street-Bank-Plans-Its-Way-to-National-Scale-43651466862c81818adbf4b6fc03cf74" target="_blank" rel="noopener"><span class="d">5 Nov 2026</span><div><h3>PNC: how a Main Street bank plans its way to national scale</h3><p>Growth through acquisition, from National City in 2008 to BBVA USA and FirstBank, read through planning, organising, leading and control. From a group study in which I covered planning.</p></div><span class="t">Corporate playbook</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="essay" href="https://screeching-broccoli-e0c.notion.site/LVMH-How-the-World-s-Largest-Luxury-Group-Was-Bought-Not-Built-43451466862c81aab0c6e9645e018dcf" target="_blank" rel="noopener"><span class="d">3 Oct 2026</span><div><h3>LVMH: how the world’s largest luxury group was bought, not built</h3><p>How 75 houses and €80.8bn of revenue were assembled deal by deal, from the Hermès stake-building to the $16.2bn Tiffany purchase, and what holds the portfolio together.</p></div><span class="t">Corporate playbook</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="essay" href="https://screeching-broccoli-e0c.notion.site/A-Tale-of-Two-Work-Cultures-31151466862c807e8c71c6c743db8151" target="_blank" rel="noopener"><span class="d">26 Feb 2026</span><div><h3>A tale of two work cultures</h3><p>Fourteen Indian and French students on one project, and what their habits showed: “work first” against “life first”, and what each culture could take from the other.</p></div><span class="t">Work &amp; judgement</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="essay" href="https://screeching-broccoli-e0c.notion.site/The-Misreading-of-Risk-in-Modern-Decision-Making-31151466862c80aa93c9f18233466315" target="_blank" rel="noopener"><span class="d">23 Feb 2026</span><div><h3>The misreading of risk in modern decision-making</h3><p>Why organisations measure volatility but miss vulnerability, and why risk now has to be read as a connected system and planned for in ranges, not single forecasts.</p></div><span class="t">Strategy &amp; risk</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="essay" href="https://screeching-broccoli-e0c.notion.site/The-Silent-Weight-of-Modern-Workplaces-31151466862c806dadc0f8f5b4bd6ed3" target="_blank" rel="noopener"><span class="d">18 Feb 2026</span><div><h3>The silent weight of modern workplaces</h3><p>Why unmanaged pressure narrows judgement and communication, and why knowing when to slow down is a working skill rather than a weakness.</p></div><span class="t">Work &amp; judgement</span><span class="arrow" aria-hidden="true">↗</span></a>
+  </div>
+  <div class="wfoot"><p>Published on Notion, in four series: Strategy &amp; risk, Corporate playbooks, Work &amp; judgement, and Research.</p><a class="btn main" href="https://screeching-broccoli-e0c.notion.site/First-Principles-31151466862c801483c5c660da236556" target="_blank" rel="noopener">Read First Principles ↗</a></div>
 </div></section>
 
 <section class="band" id="credentials"><div class="wrap">
